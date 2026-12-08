@@ -4,7 +4,7 @@ The Duke's Cup website built with Hugo static site generator.
 
 ## 🚀 Live Site
 
-The website is automatically deployed to GitHub Pages: https://alexeytrekin.github.io/dukescup/
+The website is automatically deployed to AWS S3: https://dukescup2027.site/
 
 ## 🛠️ Development
 
@@ -97,9 +97,11 @@ The `print-ready/` folder is gitignored.
 
 ## 🔄 Deployment
 
-The site is automatically deployed to GitHub Pages using GitHub Actions whenever you push to the `main` branch. The workflow:
+The site is automatically deployed to AWS using GitHub Actions (`.github/workflows/deploy-aws.yml`) whenever you push to the `main` branch. The workflow:
 
 1. Checks out the code
 2. Sets up Hugo
 3. Builds the site
-4. Deploys to GitHub Pages
+4. Signs in to AWS with the IAM role in the repository variable `AWS_ROLE_ARN` (OIDC)
+5. Syncs `landing/public` to the S3 bucket `dukescup2027.site` (region `eu-north-1`)
+6. Invalidates the CloudFront cache, if the repository variable `CLOUDFRONT_DISTRIBUTION_ID` is set

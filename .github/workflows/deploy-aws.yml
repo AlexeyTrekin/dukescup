@@ -61,7 +61,7 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync ./landing/public s3://dukescup.site \
+          aws s3 sync ./landing/public s3://dukescup2027.site \
             --delete \
             --cache-control "max-age=3600"
 
