@@ -89,6 +89,15 @@ strip_fm $RULES/judges-guidelines.md | pandoc -f markdown -o $OUT/judges-guideli
 
 The `print-ready/` folder is gitignored.
 
+### Participants List
+
+The page `/participants/` shows the applicants of each category. The browser loads the lists from a public Google Sheet, so the site does not need a rebuild when the lists change.
+
+- The private sheet with the form answers has a `Status` column: `applied` (empty cell), `confirmed`, `waitlist`, `withdrawn`, `declined`.
+- The public sheet imports only name, club, categories and status with `IMPORTRANGE`. It has one sheet for each category: row 1 is the title, row 2 the headers, rows 3+ are Name, Club, Status.
+- `landing/content/participants.md` holds the public sheet id, and the `gid` and number of places of each category sheet.
+- The page shows `applied`, `confirmed` and `waitlist`. It hides the other statuses.
+
 ## 📁 Project Structure
 - `landing/` - Hugo site source files
 - `media/` - Local media files (gitignored, synced from S3)

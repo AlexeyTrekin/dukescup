@@ -27,6 +27,8 @@ You can pick one main category and as many secondary ones as you like. Main appl
 
 There are 24 places in Open categories, 12 in Women's and Experimental.
 
+See [who has applied]({{< relref "/participants" >}}).
+
 Please give the [competition rules]({{< relref "/rules" >}}) a read before you apply.
 
 ## Questions?

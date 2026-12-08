@@ -79,6 +79,11 @@ enableEmoji = true
     url = "/applications/"
     weight = 20
   [[menu.main]]
+    identifier = "participants"
+    name = "Participants"
+    url = "/participants/"
+    weight = 25
+  [[menu.main]]
     identifier = "rules"
     name = "Rules"
     url = "/rules/"
