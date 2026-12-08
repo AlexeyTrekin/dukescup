@@ -1,0 +1,20 @@
+{{- /* Lists the participants of each nomination. The sheet id and the nominations come from the page front matter. assets/js/participants.js fills the tables in the browser. */ -}}
+{{- $sheet := .Page.Params.sheetId -}}
+{{- if not $sheet -}}
+  {{- errorf "participants: sheetId is missing in the front matter (%s)" .Position -}}
+{{- end -}}
+<div class="participants" data-sheet="{{ $sheet }}">
+{{- range .Page.Params.nominations }}
+  <section class="nomination" data-gid="{{ .gid }}" data-places="{{ .places }}">
+    <h2>{{ .title }}</h2>
+    <p class="nomination-count">Loading…</p>
+    <table class="nomination-table" hidden>
+      <thead><tr><th>#</th><th>Name</th><th>Club</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+{{- end }}
+</div>
+<noscript><p>Turn on JavaScript to see the participants.</p></noscript>
+{{- $js := resources.Get "js/participants.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

@@ -7,6 +7,7 @@ title: "Applications"
 
 <div class="register-cta">
   <a class="register-button" href="https://docs.google.com/forms/d/e/1FAIpQLScibBa4dlGq6S_sXucS6nCueWwHRBGQbz86LzAl7SpXhRBhrA/viewform?usp=header" target="_blank" rel="noopener">🗡️ Apply now</a>
+  <a class="register-button" href="{{< relref "/participants" >}}">📋 See applications list</a>
 </div>
 
 ## Entry fee
