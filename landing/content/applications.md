@@ -31,6 +31,6 @@ There are 24 places in Open categories, 12 in Women's and Experimental.
 Please give the [competition rules]({{< relref "/rules" >}}) a read before you apply.
 
 ## Questions?
-Write to us at **dukescup@gmail.com** or find us on [Facebook](https://www.facebook.com/share/1BguCP4gDk/). We're happy to help.
+Write to us at **dukescup@gmail.com** or find us on [Facebook](https://www.facebook.com/share/1FgSBW5CdY/). We're happy to help.
 
 [← Back to Home]({{< relref "/" >}})

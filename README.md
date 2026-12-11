@@ -89,6 +89,15 @@ strip_fm $RULES/judges-guidelines.md | pandoc -f markdown -o $OUT/judges-guideli
 
 The `print-ready/` folder is gitignored.
 
+### Sponsors
+
+Each sponsor is one file in `landing/content/sponsors/`, for example `merilo.md`. The files fill the `/sponsors/` page and the sponsor logos in the footer.
+
+- Front matter: `title` (name and logo alt text), `weight` (order, smaller first), `logo` (image URL), `link`, `linkText`. The text of the file is the description on the page.
+- Add a sponsor: upload the logo to `s3://dukes-cup-media/sponsors/` (for the footer, about 360×240 px or smaller), then copy a sponsor file and change it.
+- Hide a sponsor: add `draft = true`. `hugo server -D` still shows drafts.
+- The "Become a Sponsor" banner is fixed in `landing/layouts/partials/sponsors-footer.html`.
+
 ### Participants List
 
 The page `/participants/` shows the applicants of each category. The browser loads the lists from a public Google Sheet, so the site does not need a rebuild when the lists change.

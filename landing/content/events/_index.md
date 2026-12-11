@@ -46,6 +46,6 @@ Our first HEMA tournament hosted at the Red Raven's historical festival
 Keep up with Duke's Cup news and announcements:
 
 - 📧 **Email:** dukescup@gmail.com
-- 📱 **Social Media:** [Follow us](https://www.facebook.com/share/1BguCP4gDk)
+- 📱 **Social Media:** [Follow us](https://www.facebook.com/share/1FgSBW5CdY/)
 
 *Thank you for being part of the Duke's Cup community!*

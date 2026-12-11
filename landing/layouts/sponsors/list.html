@@ -1,0 +1,25 @@
+{{- /* Sponsors page: the text of content/sponsors/_index.md, then one entry for each sponsor file, ordered by weight. */ -}}
+{{- define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{- with .Content }}
+<div class="post-content">{{ . }}</div>
+{{- end }}
+
+<div class="sponsors-list">
+  {{- range .Pages.ByWeight }}
+  <article class="sponsor-entry">
+    <a class="sponsor-entry-logo" href="{{ .Params.link }}" target="_blank" rel="noopener">
+      <img src="{{ .Params.logo }}" alt="{{ .Title }}">
+    </a>
+    <div class="sponsor-entry-text post-content">
+      <h2>{{ .Title }}</h2>
+      {{ .Content }}
+      <p><a href="{{ .Params.link }}" target="_blank" rel="noopener">{{ .Params.linkText | default .Params.link }} →</a></p>
+    </div>
+  </article>
+  {{- end }}
+</div>
+{{- end }}
