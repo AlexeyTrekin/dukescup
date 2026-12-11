@@ -16,6 +16,8 @@ A fight has 7 exchanges. An exchange is any effective action: a hit that gives p
 
 A stop without a decision (no exchange, unclear exchange, a stop for safety reasons) is not counted as an exchange. Make sure that the secretary records it correctly.
 
+NB: the number of exchanges is limited, so "double, zero point exchange" and "no decision, no exchange" are meaningfully different results. Be clear on this, and do not award double/aferblow as an excuse to not knowing what happened. The situation "judges were unable to decide" is normal, but we need to write it down as such.
+
 ### Doubles, afterblows and late hits
 
 Double is assigned when the second strike was already moving forward at the time of the first strike.
