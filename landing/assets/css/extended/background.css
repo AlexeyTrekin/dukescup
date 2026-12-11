@@ -99,7 +99,7 @@ table tr:nth-child(even) {
   background-color: rgba(255, 255, 255, 0.05);
 }
 
-/* Fix menu overflow - allow horizontal scroll instead of wrapping */
+/* Top menu: one line on wide screens (horizontal scroll if it does not fit), two lines on phones (see below) */
 #menu {
   gap: 10px;
   flex-wrap: nowrap;
@@ -132,13 +132,23 @@ table tr:nth-child(even) {
   }
 }
 
-/* Even smaller on small screens */
+/* Even smaller on small screens. The menu wraps, because the hidden scrollbar hides the last items. */
 @media (max-width: 600px) {
+  #menu {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    column-gap: 16px;
+    row-gap: 0;
+    /* The theme sets line-height to the header height (60px); two lines of that are too tall. */
+    line-height: 36px;
+  }
+
   #menu a {
     font-size: 13px;
   }
-  
+
+  /* column-gap spaces the items, so a wrapped line starts at the left edge */
   #menu li + li {
-    margin-inline-start: 6px;
+    margin-inline-start: 0;
   }
 }

@@ -1,0 +1,12 @@
+{{- /* Sponsor logos for the footer. The sponsors come from content/sponsors/ (drafts are left out). */ -}}
+<div class="sponsors-footer">
+  <h4>🏛️ Our Sponsors</h4>
+  <div class="sponsors-footer-logos">
+    {{- with site.GetPage "/sponsors" }}
+    {{- range .Pages.ByWeight }}
+    <a href="{{ .Params.link }}" target="_blank" rel="noopener"><img src="{{ .Params.logo }}" alt="{{ .Title }}"></a>
+    {{- end }}
+    {{- end }}
+    <a href="mailto:dukescup@gmail.com"><img src="https://dukes-cup-media.s3.amazonaws.com/sponsors/become-sponsor.png" alt="Become a Sponsor"></a>
+  </div>
+</div>

@@ -1,76 +1,82 @@
-/* Sponsors footer styling */
+/* Sponsors: footer logos (partials/sponsors-footer.html) and the Sponsors page (sponsors/list.html) */
+
+/* Footer */
+
 .sponsors-footer {
-    margin-top: 60px;
-    padding: 40px 20px;
-    background: rgba(248, 249, 250, 0.95);
-    border-top: 2px solid #e9ecef;
-    text-align: center;
+  text-align: center;
+  margin: 5px 0;
+  padding: 8px 0;
 }
 
-.sponsors-footer h3 {
-    margin: 0 0 30px 0;
-    color: var(--primary);
-    font-size: 1.8em;
-    font-weight: 600;
+.sponsors-footer h4 {
+  margin: 0 0 8px 0;
+  font-size: 1em;
 }
 
-.sponsors-grid {
-    display: flex;
-    justify-content: center;
+.sponsors-footer-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.sponsors-footer-logos img {
+  height: 120px;
+  max-width: 180px;
+  object-fit: contain;
+  background: white;
+  padding: 3px;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Sponsors page */
+
+.sponsors-list {
+  margin-top: 2em;
+}
+
+.sponsor-entry {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+}
+
+.sponsor-entry-logo {
+  flex: 0 0 auto;
+  box-shadow: none;
+}
+
+.sponsor-entry-logo img {
+  display: block;
+  width: 200px;
+  height: 160px;
+  object-fit: contain;
+  background: white;
+  padding: 8px;
+  border-radius: var(--radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sponsor-entry-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.post-content.sponsor-entry-text h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .sponsor-entry {
+    flex-direction: column;
     align-items: center;
-    gap: 40px;
-    flex-wrap: wrap;
-    max-width: 1000px;
-    margin: 0 auto;
-}
+  }
 
-.sponsor-logo {
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.sponsor-logo:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-}
-
-.sponsor-logo img {
-    height: 200px;
-    max-width: 300px;
-    object-fit: contain;
-    display: block;
-}
-
-/* Responsive design */
-@media (max-width: 768px) {
-    .sponsors-grid {
-        gap: 20px;
-    }
-    
-    .sponsor-logo img {
-        height: 150px;
-        max-width: 200px;
-    }
-}
-
-@media (max-width: 480px) {
-    .sponsors-footer {
-        padding: 30px 15px;
-    }
-    
-    .sponsors-grid {
-        flex-direction: column;
-        gap: 15px;
-    }
-    
-    .sponsor-logo img {
-        height: 120px;
-        max-width: 180px;
-    }
+  .sponsor-entry-text {
+    width: 100%;
+  }
 }
