@@ -90,6 +90,7 @@ Sabre is judged by the priority (right of way) rules. The priority is assigned p
 3. No afterblow: a hit made after the opponent's hit gets no points.
 4. In case of a double:
    - if one hit is to the leg and the other one is not, the hit to the higher zone gets 1 point, regardless of the priority;
+   - attack on point in line: point in line gets priority if it wasn't deflected first by a beat;
    - attack against counterattack: the fighter who initiated the attack gets the point;
    - parry-riposte against redoubling: the riposte gets the point;
    - if the judges can't assign the priority clearly, it is a double, no points. The same goes when the tempo is on the edge between a double and a later hit, and the first hit was made without priority (a counterattack with a slight tempo advantage).
@@ -126,8 +127,9 @@ The fighter can have a second (cornerman), who can advise the fighter between bo
 
 ### 2.2 Allowed reasons for the challenges are:
 
-- Mistake in the fencing phrase analysis
-- Mistake in qualification of the attacking or defensive actions
+- Mistake in the analysis of the exchange (tempo, priority, order of actions)
+- Mistake in qualification of the attacking or defensive actions (target, validity of the strikes)
+- Wrongly assigned or missed penalty
 - Mistake in recording of the results by secretary
 
 Other reasons of the challenges are not valid and can't be called
